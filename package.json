@@ -1,0 +1,24 @@
+{
+  "name": "inventario-ferreteria",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "ollama:create": "ollama create qwen-coder-fabio -f Modelfile",
+    "ollama:check": "ollama list && ollama ps",
+    "ollama:run": "ollama run qwen-coder-fabio \"¿Qué modelo eres?\"",
+    "ollama:models": "ollama list"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "vue": "^3.5.47"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.1",
+    "vite": "^8.4.3"
+  }
+}
