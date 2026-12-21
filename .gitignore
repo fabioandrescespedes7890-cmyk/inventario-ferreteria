@@ -12,6 +12,17 @@ dist
 dist-ssr
 *.local
 
+# Secrets y entorno
+.env
+.env.*
+!.env.example
+
+# Temporales
+*.tmp
+*.swp
+*.orig
+*~
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
