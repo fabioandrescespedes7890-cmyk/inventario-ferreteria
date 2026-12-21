@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" role="img" aria-label="Caja de tornillos">
+  <rect width="192" height="192" rx="26" fill="#FFF7ED"/>
+  <ellipse cx="96" cy="166" rx="60" ry="8" fill="#EA580C" opacity="0.12"/>
+  <path d="M42 96 L32 72 L58 62 L66 84 Z" fill="#E9C79A"/>
+  <path d="M150 96 L160 72 L134 62 L126 84 Z" fill="#E9C79A"/>
+  <rect x="52" y="70" width="88" height="30" rx="5" fill="#7C4F2C"/>
+  <g fill="#EAB308">
+    <g transform="rotate(-12 76 82)">
+      <rect x="58" y="78" width="38" height="8" rx="4"/>
+      <rect x="58" y="78" width="9" height="8" rx="3" fill="#FDE047"/>
+    </g>
+    <g transform="rotate(9 118 88)">
+      <rect x="98" y="84" width="40" height="8" rx="4"/>
+      <rect x="98" y="84" width="9" height="8" rx="3" fill="#FDE047"/>
+    </g>
+    <g transform="rotate(-4 96 94)">
+      <rect x="76" y="90" width="40" height="8" rx="4"/>
+      <rect x="76" y="90" width="9" height="8" rx="3" fill="#FDE047"/>
+    </g>
+  </g>
+  <rect x="42" y="96" width="108" height="48" rx="7" fill="#D6A66A"/>
+  <rect x="42" y="96" width="108" height="9" rx="4" fill="#C29159"/>
+  <rect x="70" y="112" width="52" height="22" rx="6" fill="#FFF7ED" opacity="0.92"/>
+  <path d="M78 119h36M78 125h24" stroke="#D6A66A" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#EAB308">
+    <g transform="rotate(-16 62 154)">
+      <rect x="44" y="150" width="38" height="8" rx="4"/>
+      <rect x="44" y="150" width="9" height="8" rx="3" fill="#FDE047"/>
+    </g>
+    <g transform="rotate(13 134 156)">
+      <rect x="114" y="152" width="38" height="8" rx="4"/>
+      <rect x="143" y="152" width="9" height="8" rx="3" fill="#FDE047"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" role="img" aria-label="Serrucho">
+  <rect width="192" height="192" rx="26" fill="#FFF7ED"/>
+  <ellipse cx="96" cy="156" rx="54" ry="8" fill="#EA580C" opacity="0.12"/>
+  <path d="M58 88 L158 76 L158 98 L58 108 Z" fill="#B8C4D0"/>
+  <path d="M58 88 L158 76 L158 82 L58 93 Z" fill="#DCE4EC"/>
+  <path d="M60 108 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6" fill="none" stroke="#8A97A6" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M28 72 h36 a10 10 0 0 1 10 10 v24 a10 10 0 0 1 -10 10 H28 a16 16 0 0 1 0 -44 z" fill="#A16207"/>
+  <rect x="35" y="82" width="26" height="24" rx="9" fill="#FFF7ED" opacity="0.92"/>
+  <path d="M28 72 h36 a10 10 0 0 1 10 10 v4 H28 z" fill="#B45309"/>
+</svg>

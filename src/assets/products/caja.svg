@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" role="img" aria-label="Producto">
+  <rect width="192" height="192" rx="26" fill="#FFF7ED"/>
+  <ellipse cx="96" cy="158" rx="54" ry="8" fill="#EA580C" opacity="0.12"/>
+  <path d="M46 78 L96 56 L146 78 L96 100 Z" fill="#E9C79A"/>
+  <path d="M46 78 L96 100 L96 146 L46 124 Z" fill="#D6A66A"/>
+  <path d="M146 78 L96 100 L96 146 L146 124 Z" fill="#C29159"/>
+  <path d="M71 89 L121 67" stroke="#F5E0BE" stroke-width="9"/>
+  <g transform="rotate(23.6 70 108)">
+    <rect x="56" y="99" width="30" height="19" rx="3" fill="#FFF7ED" opacity="0.92"/>
+    <path d="M60 105h22M60 111h15" stroke="#D6A66A" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <path d="M110 108 L134 97" stroke="#A87442" stroke-width="4" stroke-linecap="round"/>
+  <path d="M130 95 l6 1 -2 6" fill="none" stroke="#A87442" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" role="img" aria-label="Foco LED">
+  <rect width="192" height="192" rx="26" fill="#FFF7ED"/>
+  <ellipse cx="96" cy="158" rx="46" ry="8" fill="#EA580C" opacity="0.12"/>
+  <path d="M66 74 a30 30 0 0 1 60 0 c0 18 -16 22 -18 34 H84 c-2 -12 -18 -16 -18 -34 z" fill="#FDE68A"/>
+  <path d="M84 78 q12 -18 24 0" fill="none" stroke="#F59E0B" stroke-width="5" stroke-linecap="round"/>
+  <path d="M96 30 v-12 M60 44 l-8 -9 M132 44 l8 -9" stroke="#FBBF24" stroke-width="6" stroke-linecap="round"/>
+  <rect x="80" y="108" width="32" height="9" rx="4" fill="#94A3B8"/>
+  <rect x="82" y="120" width="28" height="9" rx="4" fill="#64748B"/>
+  <rect x="85" y="132" width="22" height="9" rx="4" fill="#94A3B8"/>
+  <path d="M89 141 h14 l-7 11 z" fill="#64748B"/>
+</svg>

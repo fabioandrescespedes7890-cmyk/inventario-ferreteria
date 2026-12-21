@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" role="img" aria-label="Cinta aisladora">
+  <rect width="192" height="192" rx="26" fill="#FFF7ED"/>
+  <ellipse cx="94" cy="158" rx="52" ry="8" fill="#EA580C" opacity="0.12"/>
+  <path d="M132 116 l30 8 -6 18 -30 -8 z" fill="#27272A"/>
+  <circle cx="94" cy="94" r="46" fill="#3F3F46"/>
+  <path d="M94 48 a46 46 0 0 1 46 46" fill="none" stroke="#52525B" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="94" cy="94" r="19" fill="#FFF7ED"/>
+  <circle cx="94" cy="94" r="19" fill="none" stroke="#EA580C" stroke-width="7"/>
+  <path d="M62 66 a46 46 0 0 0 -12 26" fill="none" stroke="#71717A" stroke-width="5" stroke-linecap="round"/>
+</svg>

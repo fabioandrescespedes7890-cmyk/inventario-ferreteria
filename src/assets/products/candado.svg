@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" role="img" aria-label="Candado">
+  <rect width="192" height="192" rx="26" fill="#FFF7ED"/>
+  <ellipse cx="96" cy="160" rx="52" ry="8" fill="#EA580C" opacity="0.12"/>
+  <path d="M64 94 V74 a32 32 0 0 1 64 0 v20" fill="none" stroke="#94A3B8" stroke-width="14"/>
+  <path d="M64 94 V74 a32 32 0 0 1 32 -32" fill="none" stroke="#CBD5E1" stroke-width="6" stroke-linecap="round"/>
+  <rect x="46" y="90" width="100" height="64" rx="14" fill="#F97316"/>
+  <path d="M46 104 a14 14 0 0 1 14 -14 h72 a14 14 0 0 1 14 14 v6 H46 z" fill="#FB923C"/>
+  <circle cx="96" cy="118" r="10" fill="#7C2D12"/>
+  <path d="M96 124 v13" stroke="#7C2D12" stroke-width="9" stroke-linecap="round"/>
+</svg>

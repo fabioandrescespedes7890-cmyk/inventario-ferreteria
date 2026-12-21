@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" role="img" aria-label="Juego de llaves fijas">
+  <rect width="192" height="192" rx="26" fill="#FFF7ED"/>
+  <ellipse cx="96" cy="164" rx="54" ry="8" fill="#EA580C" opacity="0.12"/>
+  <g transform="rotate(-34 96 96)">
+    <rect x="89" y="54" width="15" height="86" rx="7.5" fill="#CBD5E1"/>
+    <circle cx="96.5" cy="46" r="14" fill="none" stroke="#CBD5E1" stroke-width="9"/>
+    <rect x="89" y="24" width="15" height="14" fill="#FFF7ED"/>
+    <rect x="90" y="132" width="13" height="14" rx="4" fill="#94A3B8"/>
+  </g>
+  <g transform="rotate(34 96 96)">
+    <rect x="89" y="60" width="15" height="80" rx="7.5" fill="#94A3B8"/>
+    <circle cx="96.5" cy="52" r="13" fill="none" stroke="#94A3B8" stroke-width="8"/>
+    <rect x="90" y="32" width="13" height="13" fill="#FFF7ED"/>
+    <rect x="90" y="132" width="13" height="13" rx="4" fill="#64748B"/>
+  </g>
+  <path d="M96 74 l16 9 v18 l-16 9 -16-9 V83 z" fill="#F59E0B"/>
+  <path d="M96 74 l16 9 -16 9 -16-9 z" fill="#FBBF24"/>
+</svg>
